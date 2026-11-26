@@ -1,4 +1,4 @@
-<h1 align="center">Jonida Baçi</h1>
+<h1 align="center">Visar Martinaj</h1>
 <p align="center"><b>Full-Stack Developer</b> · IT Infrastructure & Enterprise Systems</p>
 
 <p align="center">
